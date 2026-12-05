@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="title">
+  <title id="title">Ario_A&#x27;s GitHub Stats</title>
+  <rect width="495" height="195" rx="7" fill="#0b0f19"/>
+  <g font-family="Segoe UI, Ubuntu, Arial, sans-serif" fill="#94a3b8">
+    <text x="25" y="34" fill="#6366f1" font-size="18" font-weight="600">Ario_A&#x27;s GitHub Stats</text>
+    <path d="M8 2l2 4 4 .5-3 3 .7 4L8 11.5l-3.7 2 .7-4-3-3L6 6z" transform="translate(25 52)" fill="none" stroke="#38bdf8" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="48" y="63" font-size="13" font-weight="600">Total Stars Earned:</text>
+    <text x="229" y="63" font-size="13">9</text>
+    <path d="M1 8h4m6 0h4 M11 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0" transform="translate(25 76)" fill="none" stroke="#38bdf8" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="48" y="87" font-size="13" font-weight="600">Total Commits (2026):</text>
+    <text x="229" y="87" font-size="13">19</text>
+    <path d="M4 5v6M12 8v3 M12 8a4 4 0 0 0-4-4H7m2-2L7 4l2 2 M2.5 3a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0 M2.5 13a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0 M10.5 13a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0" transform="translate(25 100)" fill="none" stroke="#38bdf8" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="48" y="111" font-size="13" font-weight="600">Total PRs:</text>
+    <text x="229" y="111" font-size="13">1</text>
+    <path d="M14 8a6 6 0 1 1-12 0 6 6 0 0 1 12 0 M8 4.7v3.7m0 2.4v.2" transform="translate(25 124)" fill="none" stroke="#38bdf8" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="48" y="135" font-size="13" font-weight="600">Total Issues:</text>
+    <text x="229" y="135" font-size="13">1</text>
+    <path d="M3 2h10v12H3a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zm0 9h10M6 4v4" transform="translate(25 148)" fill="none" stroke="#38bdf8" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="48" y="159" font-size="13" font-weight="600">Contributed to (last year):</text>
+    <text x="229" y="159" font-size="13">5</text>
+    <circle cx="410" cy="99" r="37" fill="none" stroke="#6366f1" stroke-width="5"/>
+    <text x="410" y="108" text-anchor="middle" font-size="27" font-weight="700">8</text>
+    <text x="410" y="154" text-anchor="middle" font-size="12">Public repositories</text>
+    <text x="25" y="182" font-size="10">Public GitHub activity</text>
+  </g>
+</svg>

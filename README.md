@@ -122,8 +122,8 @@ identity:
 <div align="center">
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DumbWeirdoC&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0f19&title_color=6366f1&text_color=94a3b8&icon_color=38bdf8" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DumbWeirdoC&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0f19&title_color=6366f1&text_color=94a3b8" alt="Top Languages" />
+  <img src="assets/github-stats.svg" alt="GitHub Stats" />
+  <img src="assets/top-languages.svg" alt="Top Languages" />
 </p>
 
 <p align="center">
